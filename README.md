@@ -162,4 +162,4 @@ RETURN DIVIDE ( CurrYear - PrevYear, PrevYear )
 ## 📫 Contact
 
 **Monil Soni** — Power BI Developer | BI & Analytics
-[LinkedIn](https://www.linkedin.com/in/monil-soni-69a643159/) · sonimonil605@gmail.com
+[LinkedIn](https://www.linkedin.com/in/sonimonil/) · sonimonil247@gmail.com
